@@ -37,3 +37,4 @@ test_output.txt
 !tests/opentps/
 !tests/opentps/core/MCsquare-python_interface/data/
 tests/opentps/core/opentps-testData/*.p
+.venv/
